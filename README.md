@@ -8,7 +8,7 @@ This project contains 4 HTML files for homework 15.
 - part3.syale2-main.html
 - part4.html
 - its the sample file 
-  This repository contains a collection of web design course assignments from Sharif University. This project represents the author's first practical experience in front-     end development and HTML.
+  This repository contains a collection of web design course assignments from Maktab Sharif  . This project represents the author's first practical experience in front-     end development and HTML.
   - Learning fundamental HTML concepts and web page structure
   - Understanding core HTML tags and semantic markup
   - Implementing classroom exercises practically
