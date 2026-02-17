@@ -1,4 +1,3 @@
-# HW15 HTML Project
 ## Description
 This project contains 4 HTML files for homework 15.
 
